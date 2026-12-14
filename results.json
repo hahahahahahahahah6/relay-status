@@ -124,5 +124,25 @@
     "input_tokens": null,
     "output_tokens": null,
     "response": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  {
+    "time": "2026-12-14 01:11 UTC",
+    "channel": "quick",
+    "model": "quick-smart",
+    "status": "error",
+    "latency_s": 10.67,
+    "input_tokens": null,
+    "output_tokens": null,
+    "response": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  {
+    "time": "2026-12-14 01:11 UTC",
+    "channel": "gpt",
+    "model": "gpt-6.3",
+    "status": "error",
+    "latency_s": 0.86,
+    "input_tokens": null,
+    "output_tokens": null,
+    "response": "HTTP 503: {\"error\":{\"message\":\"Service temporarily unavailable\",\"type\":\"api_error\"}}"
   }
 ]
