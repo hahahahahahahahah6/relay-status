@@ -144,5 +144,25 @@
     "input_tokens": null,
     "output_tokens": null,
     "response": "HTTP 503: {\"error\":{\"message\":\"Service temporarily unavailable\",\"type\":\"api_error\"}}"
+  },
+  {
+    "time": "2026-12-14 01:11 UTC",
+    "channel": "quick",
+    "model": "quick-smart",
+    "status": "ok",
+    "latency_s": 16.43,
+    "input_tokens": 70426,
+    "output_tokens": 296,
+    "response": "一只灰白羽毛的鹈鹕正骑着一辆红色旧自行车，摇摇晃晃地穿过清晨的公园。它两只橘黄色的蹼掌一前一后踩着脚踏板，\"吱呀吱呀\"响个不停。长长的喙下那只松垮的喉囊随着颠簸一鼓一瘪，活像挂了个装满风的布袋。为了保持平衡，它时不时扑扇一下宽大的翅膀，扇起一阵风，吹得路边的蒲公英纷纷飞散。遛狗的老人看得目瞪口呆，长椅上的小孩拍着手哈哈大笑。鹈鹕却一脸认真，昂着脖子目视前方。拐弯的时候，它还用喙尖\"叮铃\"一声按响车铃，好像在提醒大家给它让路。"
+  },
+  {
+    "time": "2026-12-14 01:12 UTC",
+    "channel": "gpt",
+    "model": "gpt-6.3",
+    "status": "error",
+    "latency_s": 0.85,
+    "input_tokens": null,
+    "output_tokens": null,
+    "response": "HTTP 503: {\"error\":{\"message\":\"Service temporarily unavailable\",\"type\":\"api_error\"}}"
   }
 ]
